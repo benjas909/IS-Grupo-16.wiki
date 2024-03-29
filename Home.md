@@ -9,7 +9,7 @@ Este es el repositorio del *Grupo 7*, cuyos integrantes son:
 
 ## README
 
-Puede acceder a la README mediante el siguiente [enlace](https://gitlab.inf.utfsm.cl/daniel.parraguez/inf236-2023-2-grupo-7/-/blob/a52d60f9b2afc5438ffdb9dc1ce55fae23f4ddc8/README.md)
+Puede acceder a la README mediante el siguiente [enlace](https://github.com/benjas909/IS-Grupo-16/blob/main/README.md)
 
 ## Videos
 
