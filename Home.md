@@ -27,3 +27,4 @@ Puede acceder a la README mediante el siguiente [enlace](https://github.com/benj
 * [Pruebas de funcionamiento](Pruebas-de-funcionamiento)
 * [Prototipos de vistas](Prototipo-de-vistas)
 * [Avance en prototipo](Avance-en-prototipo)
+* [Resultados del proyecto](Resultados-del-proyecto)
