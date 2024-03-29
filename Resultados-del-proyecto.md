@@ -1,0 +1,2 @@
+El resultado del proyecto fue un éxito casi en su totalidad, nos hubiese gustado poder realizar un poco mas de frontend para una mejor estética pero el funcionamiento esta correcto, todas las Hu son funcionales, y las vistas según el permiso del usuario también esta implementado, solo faltó terminar de implementar el sistema de registro y login.
+El backend del sistema de usuario fue completado, y las view de login y register también, solo faltó conectarlas.
