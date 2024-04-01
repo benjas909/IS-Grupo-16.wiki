@@ -15,6 +15,9 @@ Integrantes actuales *Grupo 16*:
 * Felipe Nuñez - 202173568-2
 * **Tutor**: Martín Campos
 
+## Retrospectiva
+[Retrospectiva 2024-1](Retrospectiva)
+
 ## README
 
 Puede acceder a la README mediante el siguiente [enlace](https://github.com/benjas909/IS-Grupo-16/blob/main/README.md)
