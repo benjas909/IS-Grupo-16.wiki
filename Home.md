@@ -1,11 +1,19 @@
-# Grupo 7
+# Grupo 7 (2023-2) / Grupo 16 (2024-1)
 
-Este es el repositorio del *Grupo 7*, cuyos integrantes son:
+Integrantes originales *Grupo 7*:
 
 * Benjamin Aguilera  - 202173507-0
 * Felipe Nuñez - 202173568-2
 * Felipe Zambrano - 202011502-8
 * **Tutor**: Daniel Parraguez
+
+Integrantes actuales *Grupo 16*:
+
+* Benjamín Aguilera - 202173507-0
+* Benjamín Cárdenas - 202073572-7
+* Alexander Inostroza - 202173595-K
+* Felipe Nuñez - 202173568-2
+* **Tutor**: Martín Campos
 
 ## README
 
