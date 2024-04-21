@@ -31,7 +31,7 @@ Puede acceder a la README mediante el siguiente [enlace](https://github.com/benj
 ## Entregas
 
 * [Objetivos y criterios de éxito del proyecto](Objetivos-y-criterios-de-éxito-del-proyecto)
-* [Actores relevantes](Actores-relevantes)
+* [Actores relevantes (Actualizado 2024-1)](Actores-relevantes)
 * [Diagrama de contexto](Diagrama-de-contexto)
 * [Modelo de dominio](Modelo-de-dominio)
 * [Diagramas de secuencia](Diagramas-de-secuencia)
