@@ -1,1 +1,1 @@
-![imagen_2023-10-22_232759303](https://github.com/benjas909/IS-Grupo-16/assets/91402606/4fb134ee-ae8f-4118-a544-f643e3400a95)
+![Modelo](https://github.com/benjas909/IS-Grupo-16/assets/94477149/21cdb9ab-dacf-41e4-9c8b-b64c3d90e190)
