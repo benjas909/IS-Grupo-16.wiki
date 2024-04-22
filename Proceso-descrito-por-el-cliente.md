@@ -12,4 +12,4 @@
 
 6. Cliente - de ser autorizada su solicitud recibira el credito
 
-7. la ficha del cliente junto con su solicitud son agregadas a la base de datos para se utilizadas en los informes generados por el analista de datos
+7. la ficha del cliente junto con su solicitud son agregadas a la base de datos para ser utilizadas en los informes generados por el sofware y ser revisados por un analista de datos
