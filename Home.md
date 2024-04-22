@@ -32,8 +32,8 @@ Puede acceder a la README mediante el siguiente [enlace](https://github.com/benj
 
 * [Objetivos y criterios de éxito del proyecto](Objetivos-y-criterios-de-éxito-del-proyecto)
 * [Actores relevantes (Actualizado 2024-1)](Actores-relevantes)
-* [Diagrama de contexto](Diagrama-de-contexto)
-* [Modelo de dominio](Modelo-de-dominio)
+* [Diagrama de contexto (Actualizado 2024-1)](Diagrama-de-contexto)
+* [Modelo de dominio (Actualizado 2024-1)](Modelo-de-dominio)
 * [Diagramas de secuencia](Diagramas-de-secuencia)
 * [Pruebas de funcionamiento](Pruebas-de-funcionamiento)
 * [Prototipos de vistas](Prototipo-de-vistas)
