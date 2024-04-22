@@ -1,4 +1,4 @@
-El proceso para un nuevo cliente de la financiera seria el siguiente
+**El proceso para un nuevo cliente de la financiera seria el siguiente**
 
 1. Cliente - interesado en solicitar un préstamo se presenta ante la financiera para informarse sobre el proceso
 
