@@ -11,3 +11,5 @@
 5. Supervisor financiero - recibe la solicitud y despues de analizarla decide si autorizarla o no
 
 6. Cliente - de ser autorizada su solicitud recibira el credito
+
+7. la ficha del cliente junto con su solicitud son agregadas a la base de datos para se utilizadas en los informes generados por el analista de datos
