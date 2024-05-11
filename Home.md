@@ -22,13 +22,7 @@ Integrantes actuales *Grupo 16*:
 
 Puede acceder a la README mediante el siguiente [enlace](https://github.com/benjas909/IS-Grupo-16/blob/main/README.md)
 
-## Videos
-
-* [Video presentación cliente](https://drive.google.com/file/d/1FTGfby__ccqlbJhUhGc4fgrdxW_RgDtJ/view?usp=sharing) 
-* [Video entrega 4 (Prototipo inicial)](https://youtu.be/fZEfAud2p0Y)
-* [Video entrega final](https://youtu.be/JNEH1ChkoOE)
-
-## Entregas
+## Entregas ISW
 
 * [Objetivos y criterios de éxito del proyecto](Objetivos-y-criterios-de-éxito-del-proyecto)
 * [Actores relevantes (Actualizado 2024-1)](Actores-relevantes)
@@ -43,3 +37,9 @@ Puede acceder a la README mediante el siguiente [enlace](https://github.com/benj
 * [Prototipos de vistas](Prototipo-de-vistas)
 * [Avance en prototipo](Avance-en-prototipo)
 * [Resultados del proyecto](Resultados-del-proyecto)
+
+#### Videos
+
+* [Video presentación cliente](https://drive.google.com/file/d/1FTGfby__ccqlbJhUhGc4fgrdxW_RgDtJ/view?usp=sharing) 
+* [Video entrega 4 (Prototipo inicial)](https://youtu.be/fZEfAud2p0Y)
+* [Video entrega final](https://youtu.be/JNEH1ChkoOE)
