@@ -24,7 +24,6 @@ Puede acceder a la README mediante el siguiente [enlace](https://github.com/benj
 
 ## Entregas ISW
 
-* [Objetivos y criterios de éxito del proyecto](Objetivos-y-criterios-de-éxito-del-proyecto)
 * [Actores Relevantes (Nuevos requerimientos)](Actores-Relevantes-Nuevos-Requerimientos)
 * [Diagrama de contexto (Actualizado 2024-1)](Diagrama-de-contexto)
 * [Modelo de dominio (Actualizado 2024-1)](Modelo-de-dominio)
@@ -33,6 +32,7 @@ Puede acceder a la README mediante el siguiente [enlace](https://github.com/benj
 
 ### Entregas ADSW
 * [Diagramas de secuencia](Diagramas-de-secuencia)
+* [Objetivos y criterios de éxito del proyecto](Objetivos-y-criterios-de-éxito-del-proyecto)
 * [Pruebas de funcionamiento](Pruebas-de-funcionamiento)
 * [Actores relevantes](Actores-relevantes)
 * [Prototipos de vistas](Prototipo-de-vistas)
