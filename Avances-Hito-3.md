@@ -6,7 +6,7 @@ Se agregó una nueva HU, la HU-06, y se completó la implementación de esta.
 # Test sofware con unitest:
 
 **Testeo metodos create para los usuarios y clientes:**
-![image](https://github.com/benjas909/IS-Grupo-16/assets/152534886/8f7dcac7-da45-49e5-831f-c85deabe8053)
+![image](https://github.com/benjas909/IS-Grupo-16/assets/152534886/a8cf91ca-4474-44d7-bf7a-005e3814f175)
 
 **Testeo metodo GET para los clientes:**
 
