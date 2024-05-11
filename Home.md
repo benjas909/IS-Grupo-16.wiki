@@ -19,11 +19,9 @@ Integrantes actuales *Grupo 16*:
 [Retrospectiva 2024-1](Retrospectiva)
 
 ## README
-
 Puede acceder a la README mediante el siguiente [enlace](https://github.com/benjas909/IS-Grupo-16/blob/main/README.md)
 
 ## Entregas ISW
-
 * [Actores Relevantes (Nuevos requerimientos)](Actores-Relevantes-Nuevos-Requerimientos)
 * [Nuevos objetivos y criterios de éxito](Nuevos-Objetivos-y-criterios-de-éxito)
 * [Nuevo diagrama de contexto](Nuevo-Diagrama-de-Contexto)
