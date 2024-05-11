@@ -1,4 +1,4 @@
-### Los actores relevantes identificados en los nuevos requerimientos son los siguientes
+Los actores relevantes identificados en los nuevos requerimientos son los siguientes
 
 * Cliente
 * Ejecutivos Financieros
