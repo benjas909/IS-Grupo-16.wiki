@@ -1,0 +1,3 @@
+Objetivos y criterios de éxito identificados en los nuevos requerimientos.
+
+* Automatización de la generación de informes: Implementar un sistema automatizado que genere informes utilizando los datos de los créditos, esto con el objetivo de poder analizar de manera mas detallada las condiciones económicas de la financiera. También estos informes serán utilizados para informar a las empresas reguladoras para así formalizar su funcionamiento dentro del mercado financiero.
