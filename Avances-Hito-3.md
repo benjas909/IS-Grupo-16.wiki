@@ -15,3 +15,8 @@ Se agregó una nueva HU en la seccion "Issues" del repositorio, la HU-06, y se c
 **Testeo metodo GET para los usuarios:**
 
 ![image](https://github.com/benjas909/IS-Grupo-16/assets/152534886/6b342c22-f439-4239-96d6-a0e5a891e9b7)
+
+**Captura funciones de testeo implementadas:**
+
+![image](https://github.com/benjas909/IS-Grupo-16/assets/152534886/81ddc9ab-f3dc-430d-9572-aa714d156897)
+
