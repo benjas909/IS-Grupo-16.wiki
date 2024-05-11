@@ -26,6 +26,7 @@ Puede acceder a la README mediante el siguiente [enlace](https://github.com/benj
 
 * [Actores Relevantes (Nuevos requerimientos)](Actores-Relevantes-Nuevos-Requerimientos)
 * [Nuevos objetivos y criterios de éxito](Nuevos-Objetivos-y-criterios-de-éxito)
+* [Nuevo diagrama de contexto](Nuevo-Diagrama-de-Contexto)
 * [Modelo de dominio (Actualizado 2024-1)](Modelo-de-dominio)
 * [Avance Hito 2 (2024-1)](Avance-Hito-2)
 * [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
