@@ -1,7 +1,7 @@
 Para el cliente de la financiera hemos identificado los siguientes concerns:
 la adición o eliminación de funcionalidades, la seguridad de los datos del usuario y la prevención de fallas
 
-# * Adición o eliminación de funcionalidades:
+# Adición o eliminación de funcionalidades:
 1. Concern: La capacidad de agregar o eliminar funcionalidades de manera eficiente es muy importante para adaptarse rápidamente a los cambios del mercado y las necesidades del cliente, así logrando un resultado final con mayor modularidad.
 2. Impacto en las Decisiones: Esta preocupación requiere una arquitectura flexible y extensible. Es fundamental diseñar el sistema con modularidad para que nuevas funcionalidades puedan ser añadidas o eliminadas sin afectar otros componentes del sistema.
 3. Acciones Necesarias: el diseño actual no es lo suficientemente modular, se necesita una reestructurar el código para mejorar la cohesión y reducir el acoplamiento entre componentes. 
@@ -23,7 +23,7 @@ la adición o eliminación de funcionalidades, la seguridad de los datos del usu
 
 ## Compromisos y Riesgos Potenciales
 
-# * Trade-offs:
+# Trade-offs:
 
 1. Modularidad vs. Complejidad: Mejorar el modularidad puede aumentar la complejidad del diseño. Se debe encontrar un equilibrio entre hacer el sistema más flexible y mantenerlo simple para evitar futuros problemas.
 
