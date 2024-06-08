@@ -38,7 +38,7 @@ la adición o eliminación de funcionalidades, la seguridad de los datos del usu
 
 # Iteracion HUs
 
-Haciendo un análisis del hito 2 y 3, desarrollamos la HU 6 y 5 para implementarla en la plataforma de la financiera, estas historias de usuario estan correctamente implementadas en nuestro sistema y son coherente con nuestra visión de arquitectura para seguridad, modularidad y disponibilidad, ya que funciona con normalidad y no presento vulnerabilidades a la hora de ser testeada su implementación. Además, por medio de las pruebas pudimos corroborar el normal funcionamiento de las HU 2 y 3.
+Haciendo un análisis del hito 2 y 3, desarrollamos la HU 6 y 5 para implementarla en la plataforma de la financiera, estas historias de usuario estan correctamente implementadas en nuestro sistema y son coherente con nuestra visión de arquitectura para seguridad, modularidad y disponibilidad, ya que funciona con normalidad y no presento vulnerabilidades a la hora de ser testeada su implementación. Además, por medio de las pruebas pudimos corroborar el normal funcionamiento de las HU 2, 3, 5 y 6.
 Por estos motivos para esta entrega no pudimos justificar cambios al código provenientes del análisis de los hitos precedentes o por medio de las pruebas testeo, por lo que, decidimos comenzar la implementación de las HU 4, siguiendo con nuestra visión de arquitectura, pero estos cambios por ahora son superficiales y todavía no logramos un desarrollo completo de estas funcionalidades
 
 
