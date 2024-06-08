@@ -36,3 +36,9 @@ la adición o eliminación de funcionalidades, la seguridad de los datos del usu
 
 2. Bajo Rendimiento: Enfocarse demasiado en el modularidad podría resultar en un sistema que no cumpla con otros requisitos críticos, como el rendimiento o la seguridad, especialmente bajo condiciones de alta carga o ataques de seguridad.
 
+# Iteracion HUs
+
+Haciendo un análisis del hito 2 y 3, desarrollamos la HU 6 para implementarla en la plataforma de la financiera, esta historia de usuario esta correctamente implementada en nuestro sistema y es coherente con nuestra visión de arquitectura para seguridad, modularidad y disponibilidad, ya que funciona con normalidad y no presento vulnerabilidades a la hora de ser testeada su implementación. Además, por medio de las pruebas pudimos corroborar el normal funcionamiento de las HU 2 y 3.
+Por estos motivos para esta entrega no pudimos justificar cambios al código provenientes del análisis de los hitos precedentes o por medio de las pruebas testeo, por lo que, decidimos comenzar la implementación de las HU 4 y 5, siguiendo con nuestra visión de arquitectura, pero estos cambios por ahora son superficiales y todavía no logramos un desarrollo completo de estas funcionalidades
+
+
