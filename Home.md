@@ -30,6 +30,7 @@ Puede acceder a la README mediante el siguiente [enlace](https://github.com/benj
 * [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
 * [Avances Hito 3 (2024-1)](Avances-Hito-3)
 * [Avances Hito 4 (2024-1)](Avances-Hito-4)
+* [Video Hito 4](https://www.youtube.com/watch?v=Imij9XSXRYg)
 
 ## Entregas ADSW
 * [Diagramas de secuencia](Diagramas-de-secuencia)
