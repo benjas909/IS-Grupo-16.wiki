@@ -30,6 +30,8 @@ De las recomendaciones hechas por la aplicación Sonarqube valoramos las que tuv
 
 En relación a las HU implementadas en las entregar anteriores, al hacer el análisis con Sonarqube, la única quality issue que tenía un impacto significativo fue la primera mencionada en la sección anterior y fue corregida.
 
+El otro quality issue descrito, así como la mayoría de los observados al utilizar la herramienta, no están relacionados a nuestras HUs y no presentan un problema de mayor gravedad, por lo que no se justifican cambios urgentes en el código, más allá de eliminar comentarios o strings sueltos como en la quality issue corregida.
+
 La nueva versión del código ya fue actualizada en los archivos del repositorio y queda versionado en la carpeta "inspections/".
 
 # Pruebas de Carga con Apache JMeter 
