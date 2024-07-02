@@ -31,7 +31,7 @@ Puede acceder a la README mediante el siguiente [enlace](https://github.com/benj
 * [Avances Hito 3 (2024-1)](Avances-Hito-3)
 * [Avances Hito 4 (2024-1)](Avances-Hito-4)
 * [Video Hito 4](https://www.youtube.com/watch?v=Imij9XSXRYg)
-* [Avance Hito 5 (2024-1)](Hito-5)
+* [Avance Hito 5 (2024-1)](Avances-Hito-5)
 
 ## Entregas ADSW
 * [Diagramas de secuencia](Diagramas-de-secuencia)
