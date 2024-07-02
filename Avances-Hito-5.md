@@ -36,3 +36,16 @@ La nueva versión del código ya fue actualizada en los archivos del repositorio
 
 # Pruebas de Carga con Apache JMeter 
 
+Se han creado 3 pruebas de carga:
+-Test Create User
+-Test Get Clients
+-Test Login
+
+La prueba de carga que se ejecutó fue la de Test Login
+Se hicieron 2 tests con distintos parametros. 
+El primer test no logró superar 1 segundo de tiempo de respuesta, , los parametros usados fueron: 40 threads, 5 segundos de subida, 10 bucles.
+El segundo test pasó el segundo de tiempo de respuesta, los parametros usados fueron: 90 threads, 5 segundos de subida, 5 bucles.
+
+Creemos que se alcanza el resultado esperado, ya que se logra demorar menos de 1 segundo por respuesta con 400 login de usuario en un corto lapso de tiempo. Esto testeado en un pc relativamente malo. 
+
+Si se necesitaría mayor poder de procesamiento habría que hostear el backend en un mejor pc.
